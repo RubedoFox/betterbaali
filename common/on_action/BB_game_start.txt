@@ -1,0 +1,35 @@
+on_game_start_after_lobby = {
+	on_actions = { BB_on_game_start }
+}
+
+#setup for AI Baali
+BB_on_game_start = {
+    effect = {
+        every_ruler = {
+            if = {
+			    limit = {
+			    	is_ai = yes
+                    is_baali_trigger = yes
+			    }
+                if = {
+                    limit = {
+                        OR = {
+                            has_title = title:k_angellisater
+                            top_liege.primary_title = {
+							    this = title:k_angellisater
+						    }
+                            has_title = title:k_moloch
+                            top_liege.primary_title = {
+							    this = title:k_moloch
+						    }
+                        }
+                    }
+                    add_trait = known_baali
+                }
+			    else = {
+			    	BB_hide_baali_effect = yes
+			    }
+            }
+        }
+    }
+}

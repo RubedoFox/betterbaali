@@ -1,0 +1,220 @@
+﻿#added by better baali
+BB_set_fake_clan_effect = {
+	remove_trait = witch
+	add_secret = { TYPE = secret_witch }
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_assamite } }
+		add_character_flag = false_assamite
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_brujah } }
+		add_character_flag = false_brujah
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_caitiff } }
+		add_character_flag = false_caitiff
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_cacophony } }
+		add_character_flag = false_cacophony
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_cappadocian } }
+		add_character_flag = false_cappadocian
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_gangrel } }
+		add_character_flag = false_gangrel
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_gargoyle } }
+		add_character_flag = false_gargoyle
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_giovanni } }
+		add_character_flag = false_giovanni
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_kiasyd } }
+		add_character_flag = false_kiasyd
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_impundulu } }
+		add_character_flag = false_impundulu
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_lamia } }
+		add_character_flag = false_lamia
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_lasombra } }
+		add_character_flag = false_lasombra
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_maeghar } }
+		add_character_flag = false_maeghar
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_malkavian } }
+		add_character_flag = false_malkavian
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_nagaraja } }
+		add_character_flag = false_nagaraja
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_nosferatu } }
+		add_character_flag = false_nosferatu
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_ravnos } }
+		add_character_flag = false_ravnos
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_salubri } }
+		add_character_flag = false_salubri
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_setite } }
+		add_character_flag = false_setite
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_toreador } }
+		add_character_flag = false_toreador
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_tremere } }
+		add_character_flag = false_tremere
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_truebrujah } }
+		add_character_flag = false_truebrujah
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_tzimisce } }
+		add_character_flag = false_tzimisce
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_ventrue } }
+		add_character_flag = false_ventrue
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_custombloodline } }
+		add_character_flag = false_custombloodline
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_chibo } }
+		add_character_flag = false_chibo
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_monomi } }
+		add_character_flag = false_monomi
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_kishu } }
+		add_character_flag = false_kishu
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_kizoku } }
+		add_character_flag = false_kizoku
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_bushi } }
+		add_character_flag = false_bushi
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_kuntilanak } }
+		add_character_flag = false_kuntilanak
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_sangun } }
+		add_character_flag = false_sangun
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_anh } }
+		add_character_flag = false_anh
+	}
+	if = {
+		limit = { scope:vampiresire = { has_character_flag = false_banpaia } }
+		add_character_flag = false_banpaia
+	}
+}
+
+BB_hide_baali_effect = {
+	remove_trait = witch
+	add_secret = { TYPE = secret_witch }
+	add_secret = { TYPE = secret_baali }
+
+	if = {
+		limit = {
+			house ?= house:house_angellisater
+		}
+		add_character_flag = false_lasombra
+	}
+	if = {
+		limit = {
+			house ?= house:house_angellisater
+		}
+		add_character_flag = false_lasombra
+	}
+	if = {
+		limit = {
+			house ?= house:house_nergal
+		}
+		add_character_flag = false_malkavian
+	}
+	if = {
+		limit = {
+			house ?= house:house_moloch
+		}
+		add_character_flag = false_brujah
+	}
+	if = {
+		limit = {
+			house ?= house:house_ennamaru
+		}
+		add_character_flag = false_toreador
+	}
+}
+
+BB_reveal_baali_effect = {
+	remove_secret = { TYPE = secret_witch }
+	add_trait = witch
+	remove_secret = { TYPE = secret_baali }
+	add_trait = known_baali
+
+	remove_character_flag = false_assamite
+    remove_character_flag = false_brujah
+    remove_character_flag = false_caitiff
+    remove_character_flag = false_cacophony
+    remove_character_flag = false_cappadocian
+    remove_character_flag = false_gangrel
+    remove_character_flag = false_gargoyle
+    remove_character_flag = false_giovanni
+    remove_character_flag = false_kiasyd
+    remove_character_flag = false_impundulu
+    remove_character_flag = false_lamia
+    remove_character_flag = false_lasombra
+    remove_character_flag = false_maeghar
+    remove_character_flag = false_malkavian
+    remove_character_flag = false_nagaraja
+    remove_character_flag = false_nosferatu
+    remove_character_flag = false_ravnos
+    remove_character_flag = false_salubri
+    remove_character_flag = false_setite
+    remove_character_flag = false_toreador
+    remove_character_flag = false_tremere
+    remove_character_flag = false_truebrujah
+    remove_character_flag = false_tzimisce
+    remove_character_flag = false_ventrue
+    remove_character_flag = false_custombloodline
+    remove_character_flag = false_chibo
+    remove_character_flag = false_monomi
+    remove_character_flag = false_kishu
+    remove_character_flag = false_kizoku
+    remove_character_flag = false_bushi
+    remove_character_flag = false_kuntilanak
+    remove_character_flag = false_sangun
+    remove_character_flag = false_anh
+    remove_character_flag = false_banpaia
+}

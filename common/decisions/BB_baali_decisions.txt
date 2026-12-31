@@ -1,0 +1,74 @@
+bb_reveal_lineage_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"
+	}
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = baali_reveal_lineage_decision_desc
+
+	is_shown = {
+		is_playable_character = yes
+        is_baali_trigger = yes
+	}
+
+	is_valid = {
+        NOT = { has_trait = known_baali }
+	}
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_at_war = no
+	}
+
+	effect = {
+		BB_reveal_baali_effect = yes
+	}
+	
+	ai_potential = {
+		always = no
+	}
+
+	ai_will_do = {
+		base = 0
+	}
+}
+
+bb_conceal_lineage_decision = {
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_dynasty_house.dds"
+	}
+	decision_group_type = major
+
+	ai_check_interval = 120
+
+	desc = baali_conceal_lineage_decision_desc
+
+	is_shown = {
+		is_playable_character = yes
+        is_baali_trigger = yes
+	}
+
+	is_valid = {
+        has_trait = known_baali
+        is_adventurer = yes
+	}
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_at_war = no
+	}
+
+	effect = {
+		#add event here to choose false lineage
+	}
+	
+	ai_potential = {
+		always = no
+	}
+
+	ai_will_do = {
+		base = 0
+	}
+}

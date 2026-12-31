@@ -1,0 +1,39 @@
+is_hidden_baali = {
+    NOT = { has_trait = known_baali }
+    OR = {
+        has_character_flag = false_assamite
+        has_character_flag = false_brujah
+        has_character_flag = false_caitiff
+        has_character_flag = false_cacophony
+        has_character_flag = false_cappadocian
+        has_character_flag = false_gangrel
+        has_character_flag = false_gargoyle
+        has_character_flag = false_giovanni
+        has_character_flag = false_kiasyd
+        has_character_flag = false_impundulu
+        has_character_flag = false_lamia
+        has_character_flag = false_lasombra
+        has_character_flag = false_maeghar
+        has_character_flag = false_malkavian
+        has_character_flag = false_nagaraja
+        has_character_flag = false_nosferatu
+        has_character_flag = false_ravnos
+        has_character_flag = false_salubri
+        has_character_flag = false_setite
+        has_character_flag = false_toreador
+        has_character_flag = false_tremere
+        has_character_flag = false_truebrujah
+        has_character_flag = false_tzimisce
+        has_character_flag = false_ventrue
+        has_character_flag = false_custombloodline
+        has_character_flag = false_chibo
+        has_character_flag = false_monomi
+        has_character_flag = false_kishu
+        has_character_flag = false_kizoku
+        has_character_flag = false_bushi
+        has_character_flag = false_kuntilanak
+        has_character_flag = false_sangun
+        has_character_flag = false_anh
+        has_character_flag = false_banpaia
+    }
+}

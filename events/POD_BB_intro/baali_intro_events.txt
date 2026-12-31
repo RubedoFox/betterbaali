@@ -1,0 +1,38 @@
+﻿namespace = bb_intro
+
+@pod_queue_icon = "gfx/interface/icons/splash_icons/pod-letters-clickable.dds"
+
+bb_intro.1 = {
+	type = character_event
+	content_source = dlc_POD
+	title = bb_intro.1.t
+	desc = bb_intro.1.desc
+	theme = baali_coa
+	left_portrait = {
+		character = root
+		animation = worry
+		}
+		
+	trigger = {
+		is_baali_trigger = yes
+	}
+		
+	immediate = {
+	}
+	
+	option = {
+		name = bb_intro.1.a
+		
+		BB_hide_baali_effect = yes
+		
+		ai_chance = 100
+	}
+	
+	option = {
+		name = bb_intro.1.b
+		
+		add_trait = known_baali
+
+		ai_chance = 0
+	}
+}
