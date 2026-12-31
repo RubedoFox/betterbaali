@@ -22,7 +22,11 @@ bb_intro.1 = {
 	
 	option = {
 		name = bb_intro.1.a
-		
+		trigger = {
+			NOT = { has_title = title:k_angellisater }
+			NOT = { has_title = title:k_moloch }
+		}
+		show_as_unavailable = { always = yes}
 		BB_hide_baali_effect = yes
 		
 		ai_chance = 100

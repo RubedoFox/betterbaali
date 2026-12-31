@@ -3473,7 +3473,7 @@ podintroductions.100 = {
 			}
 		}
 
-		#baali intro added by Better Baali submod, lets you convert baali trait to secret
+		#Baali intro added by Better Baali submod
 
 		every_player = {
 			limit = {
